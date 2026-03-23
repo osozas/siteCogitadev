@@ -653,7 +653,7 @@ header {
 
 .cogita-banner {
   overflow: hidden;
-  background: #2f2f2f;
+  background: #1f1f1f;
   padding: 24px 0;
   height: 150px;
   display: flex;
@@ -838,7 +838,7 @@ header {
     left: 0;
     width: 100%;
     height: 100%;
-    background: linear-gradient(135deg, #2f2f2f 60%, #ffda0a 100%);
+    background: radial-gradient(circle, #1f1f1fc9 85%, #ffda0a 100%);
     z-index: -1;
 }
 
@@ -1300,6 +1300,55 @@ header {
 .servicos {
     position: relative;
     padding-top: 3vw;
+    padding-bottom: 3vw;
+}
+
+#servicos {
+    background-image: url('assets/images/fundoportfolio.jpg');
+    background-size: 50%;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+}
+
+#servicos::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: #1f1f1fc9;
+    z-index: 1;
+}
+
+#servicos .container {
+    position: relative;
+    z-index: 2;
+}
+
+
+#portfolio {
+    background-image: url('assets/images/backgroundservicos.jpg');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+#portfolio::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: #1f1f1fc9;
+    z-index: 1;
+}
+
+#portfolio .container {
+    position: relative;
+    z-index: 2;
 }
 
 .servicos::before {
@@ -2070,7 +2119,7 @@ header {
 
 .contato {
     padding: 5rem 0;
-    background: #0f0f0f;
+    background: #1f1f1f;
 }
 
 .contato-grid {
