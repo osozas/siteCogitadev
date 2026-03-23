@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cogita Labs - Soluções de TI</title>
+
+    <!-- Google Fonts (se disponíveis) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=ASTERA:wght@400;700&family=Nasalization:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container-header">
+            <div class="logo">
+                <img class="logo-menu" src="assets/images/logocogitapng.png" alt="Cogita Labs">
+            </div>
+
+            <nav class="nav-menu-floating">
+                <a href="#sobre">Sobre</a>
+                <a href="#servicos">Serviços</a>
+                <a href="#portfolio">Portfolio</a>
+                <a href="#beneficios">Benefícios</a>
+                <a href="#contato">Contato</a>
+            </nav>
+
+            <button class="hero-font-button btn" onclick="document.getElementById('contato').scrollIntoView({behavior: 'smooth'})">
+                Iniciar Projeto
+            </button>
+            <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <video class="hero-video" autoplay muted loop playsinline>
+            <source src="assets/videos/exemplocode.mp4" type="video/mp4">
+        </video>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>
+                    TRANSFORMAMOS IDEIAS EM SOLUÇÕES DIGITAIS  
+                    <span class="gradient-text">PARA SEU NEGOCIO</span>
+                </h1>
+                <p class="texto-segundo-hero">Criação de sites, sistemas e automações inteligentes</p>
+                <p class="hero-subtitle">
+                    Tecnologia sob medida para
+                    <span class="rotating-word" id="rotatingWord">advogados</span>
+                </p>
+                <div class="hero-buttons">
+                    <button class="hero-font-button btn btn-primary" onclick="document.getElementById('servicos').scrollIntoView({behavior: 'smooth'})">
+                        Ver Serviços
+                    </button>
+                    <button class="hero-font-button btn btn-secondary" onclick="document.getElementById('portfolio').scrollIntoView({behavior: 'smooth'})">
+                        Ver Portfolio
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-down">
+            <svg width="30" height="30" viewBox="0 0 30 30" fill="none" stroke="currentColor">
+                <path d="M15 5v15M8 17l7 7 7-7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+        </div>
+    </section>
+
+
+<section class="cogita-banner-primeiro">
+  <div class="banner-track">
+    <div class="banner-content">
+
+      <div class="item">
+        <img src="assets/images/pensamentoicone.png" alt="">
+        <div class="text">
+          <span class="title">COGITO</span>
+          <span class="subtitle">penso</span>
+        </div>
+      </div>
+
+      <div class="item">
+        <img src="assets/images/canetaicone.png" alt="">
+        <div class="text">
+          <span class="title">CREO</span>
+          <span class="subtitle">crio</span>
+        </div>
+      </div>
+
+      <div class="item">
+        <img src="assets/images/fogueteicon.png" alt="">
+        <div class="text">
+          <span class="title">EVOLVO</span>
+          <span class="subtitle">evoluo</span>
+        </div>
+      </div>
+
+      <!-- DUPLICA TUDO PRA LOOP -->
+      <div class="item">
+        <img src="assets/images/pensamentoicone.png" alt="">
+        <div class="text">
+          <span class="title">COGITO</span>
+          <span class="subtitle">penso</span>
+        </div>
+      </div>
+
+      <div class="item">
+        <img src="assets/images/canetaicone.png" alt="">
+        <div class="text">
+          <span class="title">CREO</span>
+          <span class="subtitle">crio</span>
+        </div>
+      </div>
+
+      <div class="item">
+        <img src="assets/images/fogueteicon.png" alt="">
+        <div class="text">
+          <span class="title">EVOLVO</span>
+          <span class="subtitle">evoluo</span>
+        </div>
+      </div>
+
+        <div class="item">
+        <img src="assets/images/pensamentoicone.png" alt="">
+        <div class="text">
+          <span class="title">COGITO</span>
+          <span class="subtitle">penso</span>
+        </div>
+      </div>
+
+      <div class="item">
+        <img src="assets/images/canetaicone.png" alt="">
+        <div class="text">
+          <span class="title">CREO</span>
+          <span class="subtitle">crio</span>
+        </div>
+      </div>
+
+      <div class="item">
+        <img src="assets/images/fogueteicon.png" alt="">
+        <div class="text">
+          <span class="title">EVOLVO</span>
+          <span class="subtitle">evoluo</span>
+        </div>
+      </div>
+
+      <!-- DUPLICA TUDO PRA LOOP -->
+      <div class="item">
+        <img src="assets/images/pensamentoicone.png" alt="">
+        <div class="text">
+          <span class="title">COGITO</span>
+          <span class="subtitle">penso</span>
+        </div>
+      </div>
+
+      <div class="item">
+        <img src="assets/images/canetaicone.png" alt="">
+        <div class="text">
+          <span class="title">CREO</span>
+          <span class="subtitle">crio</span>
+        </div>
+      </div>
+
+      <div class="item">
+        <img src="assets/images/fogueteicon.png" alt="">
+        <div class="text">
+          <span class="title">EVOLVO</span>
+          <span class="subtitle">evoluo</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Sobre -->
+<section id="sobre" class="sobre">
+    <div class="container">
+        <div class="sobre-grid">
+        
+
+            <!-- Direita: Conteúdo -->
+            <div class="sobre-content">
+                <h2>SOBRE A COGITA LABS</h2>
+                <p>Somos uma empresa especializada em soluções de TI com 2 engenheiros experientes e certificados, dedicados a transformar ideias em soluções que geram valor real para seu negócio.</p>
+
+                <h3 class="titulo-metadologia">NOSSA METODOLOGIA: <span class="destaque">Cogito</span>, <span class="destaque">Creo</span>, <span class="destaque">Evolvo</span>.</h3>
+                <p>Acreditamos que o sucesso vem de uma abordagem estruturada. Primeiro, pensamos profundamente sobre seus desafios. Depois, criamos soluções inovadoras e personalizadas. Por fim, evoluímos continuamente para garantir seu crescimento com expertise em tecnologias modernas e metodologias ágeis.</p>
+
+                <button class="btn-sobre-cogita hero-font-button btn btn-primary " onclick="document.getElementById('contato').scrollIntoView({behavior: 'smooth'})">Entre em Contato</button>
+            </div>
+
+                <!-- Esquerda: Cards -->
+            <div class="sobre-cards">
+                <div class="sobre-card">
+                    <div class="sobre-div-titulo">                    
+                        <img src="assets/images/pensamentoicone.png" alt="">
+                        <div class="sobre-div-titulo-prin">
+                            <h3>Cogito</h3>
+                            <p>Penso</p>
+                        </div>
+                    </div>
+                    <span class="card-desc">Analisamos profundamente suas necessidades e desafios para criar estratégias eficazes.</span>
+                </div>
+
+                <div class="sobre-card">
+                    <div class="sobre-div-titulo">                    
+                        <img src="assets/images/canetaicone.png" alt="">
+                        <div class="sobre-div-titulo-prin">
+                            <h3>Creo</h3>
+                            <p>Crio</p>
+                        </div>
+                    </div>
+                    <span class="card-desc">Desenvolvemos soluções inovadoras e personalizadas que transformam ideias em realidade.</span>
+                </div>
+
+                <div class="sobre-card">
+                    <div class="sobre-div-titulo">                    
+                        <img src="assets/images/fogueteicon.png" alt="">
+                        <div class="sobre-div-titulo-prin">
+                            <h3>Evolvo</h3>
+                            <p>Evoluo</p>
+                        </div>
+                    </div>
+                    <span class="card-desc">Acompanhamos seu crescimento com suporte contínuo e melhorias constantes.</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- Por que Escolher a Cogita -->
+<section id="por-que-escolher" class="por-que-escolher">
+    <div class="container">
+        <div class="section-header">
+            <h2>PORQUE ESCOLHER A COGITA?</h2>
+            <p>Soluções inovadoras com qualidade e excelência</p>
+        </div>
+        <div class="escolher-grid">
+            <!-- Card 1: Site Responsivo -->
+            <div class="escolher-card" style="--bg-image: url('assets/images/cardsite.png');">
+                <div class="card-number">01</div>
+                <h3>Sites Responsivos</h3>
+                <p>Desenvolvemos sites que se adaptam perfeitamente a qualquer dispositivo, garantindo a melhor experiência para seus clientes em mobile, tablet ou desktop.</p>
+                <div class="card-feature">
+                    <span>✓ Mobile First</span>
+                    <span>✓ Otimizado</span>
+                </div>
+            </div>
+
+            <!-- Card 2: Design Único -->
+            <div class="escolher-card" style="--bg-image: url('assets/images/carddesign.png');">
+                <div class="card-number">02</div>
+                <h3>Design Único e Personalizado</h3>
+                <p>Cada projeto recebe um design exclusivo e personalizado, refletindo a identidade única da sua marca sem usar templates genéricos.</p>
+                <div class="card-feature">
+                    <span>✓ Customizado</span>
+                    <span>✓ Moderno</span>
+                </div>
+            </div>
+
+            <!-- Card 3: Profissionais -->
+            <div class="escolher-card" style="--bg-image: url('assets/images/cardprofi.jpg');">
+                <div class="card-number">03</div>
+                <h3>Profissionais Experientes</h3>
+                <p>Nossa equipe é composta por engenheiros e designers experientes, dedicados a entregar soluções de alta qualidade e inovadoras.</p>
+                <div class="card-feature">
+                    <span>✓ Certificados</span>
+                    <span>✓ Experientes</span>
+                </div>
+            </div>
+
+            <!-- Card 4: Suporte -->
+            <div class="escolher-card" style="--bg-image: url('assets/images/cardsuporte.jpg');">
+                <div class="card-number">04</div>
+                <h3>Suporte Contínuo</h3>
+                <p>Oferecemos suporte completo após a entrega, garantindo que seu site funcione perfeitamente e receba atualizações quando necessário.</p>
+                <div class="card-feature">
+                    <span>✓ 24/7</span>
+                    <span>✓ Rápido</span>
+                </div>
+            </div>
+
+            <!-- Card 5: Preços Competitivos -->
+            <div class="escolher-card" style="--bg-image: url('assets/images/cardpagar.jpg');">
+                <div class="card-number">05</div>
+                <h3>Preços Competitivos</h3>
+                <p>Oferecemos as melhores soluções com preços justos e competitivos, sem comprometer a qualidade do trabalho entregue.</p>
+                <div class="card-feature">
+                    <span>✓ Transparente</span>
+                    <span>✓ Justo</span>
+                </div>
+            </div>
+
+            <!-- Card 6: Resultado Garantido -->
+            <div class="escolher-card" style="--bg-image: url('assets/images/cardresultado.jpg');">
+                <div class="card-number">06</div>
+                <h3>Resultado Garantido</h3>
+                <p>Comprometidos com o sucesso do seu projeto, entregamos resultados que impulsionam o crescimento e visibilidade do seu negócio.</p>
+                <div class="card-feature">
+                    <span>✓ Eficiente</span>
+                    <span>✓ Confiável</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- Serviços -->
+<section id="servicos" class="servicos">
+    <div class="container">
+        <div class="section-header">
+            <h2>Nossos Serviços</h2>
+            <p>Soluções completas para transformar sua presença digital</p>
+        </div>
+        <div class="servicos-grid">
+            <!-- Card 1: Landing Page -->
+            <div class="servico-card-pequeno" data-servico="1">
+                <img src="assets/images/landingpage.png" alt="Landing Page" class="card-icon">
+                <img src="assets/images/landingpageescuro.png" alt="Landing Page" class="card-icon-escuro">
+                <h3>Landing Page</h3>
+                <h2>ver detalhes</h2>
+            </div>
+
+            <!-- Card 2: Site Institucional -->
+            <div class="servico-card-pequeno" data-servico="2">
+                <img src="assets/images/institucional.png" alt="Site Institucional" class="card-icon">
+                <img src="assets/images/institucionalescuro.png" alt="Landing Page" class="card-icon-escuro">
+                <h3>Site Institucional</h3>
+                <h2>ver detalhes</h2>
+            </div>
+
+            <!-- Card 3: E-commerce -->
+            <div class="servico-card-pequeno" data-servico="3">
+                <img src="assets/images/ecomerce.png" alt="E-commerce" class="card-icon">
+                <img src="assets/images/ecomerceescuro.png" alt="Landing Page" class="card-icon-escuro">
+                <h3>E-commerce</h3>
+                <h2>ver detalhes</h2>
+            </div>
+
+            <!-- Card 4: Manutenção -->
+            <div class="servico-card-pequeno" data-servico="4">
+                <img src="assets/images/manutencao.png" alt="Manutenção" class="card-icon">
+                <img src="assets/images/manutencaoescuro.png" alt="Landing Page" class="card-icon-escuro">
+                <h3>Manutenção</h3>
+                <h2>ver detalhes</h2>
+            </div>
+
+            <!-- Card 5: Chatbot -->
+            <div class="servico-card-pequeno" data-servico="5">
+                <img src="assets/images/chatbot.png" alt="Chatbot IA" class="card-icon">
+                <img src="assets/images/chatbotescuro.png" alt="Landing Page" class="card-icon-escuro">
+                <h3>Chatbot IA</h3>
+                <h2>ver detalhes</h2>
+            </div>
+
+            <!-- Card 6: CRM -->
+            <div class="servico-card-pequeno" data-servico="6">
+                <img src="assets/images/crm.png" alt="CRM" class="card-icon">
+                <img src="assets/images/crmescuro.png" alt="Landing Page" class="card-icon-escuro">
+                <h3>CRM</h3>
+                <h2>ver detalhes</h2>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Modal de Serviço -->
+<div id="servicoModal" class="servico-modal">
+    <div class="modal-overlay" onclick="fecharServicoModal()"></div>
+    <div class="modal-content">
+        <button class="close-modal" onclick="fecharServicoModal()">✕</button>
+        <div class="container-titulo-servico">
+            <h2 class="titulo-servico" id="modalTitulo">Landing Page</h2>
+        </div>
+        
+        <div class="modal-body">
+            <!-- Lado Esquerdo: Informações -->
+            <div class="modal-info">
+                
+                <p id="modalResumo" class="modal-resumo">Landing pages otimizadas para conversão.</p>
+
+                <div class="modal-tipo">
+                    <button class="tipo-btn ativo" data-tipo="wordpress" onclick="mudarTipoServico(this)">WordPress</button>
+                    <button class="tipo-btn" data-tipo="codigo" onclick="mudarTipoServico(this)">Código</button>
+                </div>
+
+                <div id="modalConteudo">
+                    <p class="modal-explicacao">Desenvolvemos landing pages em WordPress com temas profissionais, otimizados para SEO e conversão.</p>
+                    <div class="modal-skills">
+                        <span class="skill-tag">WordPress</span>
+                        <span class="skill-tag">SEO</span>
+                    </div>
+                </div>
+
+                 </div>
+
+            <!-- Lado Direito: Vídeo -->
+            <div class="modal-video">
+                <video id="modalVideoElement" autoplay muted loop>
+                    <source src="assets/videos/fitlanding.mp4" type="video/mp4">
+                </video>
+            </div>
+        </div> 
+        <div class="container-botao-servico">
+            <button class="btn btn-primary hero-font-button">Solicitar Orçamento</button>
+        </div>
+    </div>
+</div>
+
+    <!-- Portfolio -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <div class="section-header">
+                <h2>Portfolio</h2>
+                <p>Projetos que transformaram negócios</p>
+            </div>
+            <div class="portfolio-grid">
+                <div class="portfolio-item" onclick="abrirModal(1)">
+                    <img src="assets/images/yellow.png" alt="Projeto 1">
+                    <div class="portfolio-overlay">
+                        <span>Ver Projeto</span>
+                    </div>
+                </div>
+                <div class="portfolio-item" onclick="abrirModal(2)">
+                    <img src="assets/images/cross.png" alt="Projeto 2">
+                    <div class="portfolio-overlay">
+                        <span>Ver Projeto</span>
+                    </div>
+                </div>
+                <div class="portfolio-item" onclick="abrirModal(3)">
+                    <img src="assets/images/lgcolors.png" alt="Projeto 3">
+                    <div class="portfolio-overlay">
+                        <span>Ver Projeto</span>
+                    </div>
+                </div>
+                <div class="portfolio-item" onclick="abrirModal(4)">
+                    <img src="assets/images/fitrackthumb.png" alt="Projeto 4">
+                    <div class="portfolio-overlay">
+                        <span>Ver Projeto</span>
+                    </div>
+                </div>
+                <div class="portfolio-item" onclick="abrirModal(5)">
+                    <img src="assets/images/codemasterthumb.png" alt="Projeto 5">
+                    <div class="portfolio-overlay">
+                        <span>Ver Projeto</span>
+                    </div>
+                </div>
+                <div class="portfolio-item" onclick="abrirModal(6)">
+                    <img src="assets/images/aslacapa.png" alt="Projeto 6">
+                    <div class="portfolio-overlay">
+                        <span>Ver Projeto</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+ <!-- Modal de Portfolio -->
+<div id="portfolioModal" class="servico-modal">
+    <div class="modal-overlay" onclick="fecharModalPortfolio()"></div>
+    <div class="modal-content">
+        <button class="close-modal" onclick="fecharModalPortfolio()">✕</button>
+        <div class="container-titulo-servico">
+            <h2 class="titulo-servico" id="modalEmpresa">Nome da Empresa</h2>
+        </div>
+
+        <div class="modal-body">
+            <!-- Lado Esquerdo: Informações -->
+            <div class="modal-info">
+                <p id="modalServico" class="modal-resumo">Serviço</p>
+
+                <div class="modal-details">
+                    <div class="detail-item">
+                        <strong>Linguagem:</strong>
+                        <span id="modalLinguagem">HTML, CSS, JavaScript</span>
+                    </div>
+                </div>
+
+                <p><strong>Descrição:</strong></p>
+                <p id="modalDescricao" class="modal-explicacao">Descrição detalhada do projeto realizado.</p>
+
+                <a id="modalLink" href="#" target="_blank" class="btn btn-primary">Visitar Site</a>
+            </div>
+
+            <!-- Lado Direito: Vídeo -->
+            <div class="modal-video">
+                <video id="modalVideoElement" autoplay muted loop>
+                    <source src="" type="video/mp4">
+                </video>
+            </div>
+        </div>
+    </div>
+</div>
+
+<section class="cogita-banner">
+  <div class="banner-track">
+    <div class="banner-content">
+
+      <div class="item">
+        <img src="assets/images/pensamentoicone.png" alt="">
+        <div class="text">
+          <span class="title">COGITO</span>
+          <span class="subtitle">penso</span>
+        </div>
+      </div>
+
+      <div class="item">
+        <img src="assets/images/canetaicone.png" alt="">
+        <div class="text">
+          <span class="title">CREO</span>
+          <span class="subtitle">crio</span>
+        </div>
+      </div>
+
+      <div class="item">
+        <img src="assets/images/fogueteicon.png" alt="">
+        <div class="text">
+          <span class="title">EVOLVO</span>
+          <span class="subtitle">evoluo</span>
+        </div>
+      </div>
+
+      <!-- DUPLICA TUDO PRA LOOP -->
+      <div class="item">
+        <img src="assets/images/pensamentoicone.png" alt="">
+        <div class="text">
+          <span class="title">COGITO</span>
+          <span class="subtitle">penso</span>
+        </div>
+      </div>
+
+      <div class="item">
+        <img src="assets/images/canetaicone.png" alt="">
+        <div class="text">
+          <span class="title">CREO</span>
+          <span class="subtitle">crio</span>
+        </div>
+      </div>
+
+      <div class="item">
+        <img src="assets/images/fogueteicon.png" alt="">
+        <div class="text">
+          <span class="title">EVOLVO</span>
+          <span class="subtitle">evoluo</span>
+        </div>
+      </div>
+
+        <div class="item">
+        <img src="assets/images/pensamentoicone.png" alt="">
+        <div class="text">
+          <span class="title">COGITO</span>
+          <span class="subtitle">penso</span>
+        </div>
+      </div>
+
+      <div class="item">
+        <img src="assets/images/canetaicone.png" alt="">
+        <div class="text">
+          <span class="title">CREO</span>
+          <span class="subtitle">crio</span>
+        </div>
+      </div>
+
+      <div class="item">
+        <img src="assets/images/fogueteicon.png" alt="">
+        <div class="text">
+          <span class="title">EVOLVO</span>
+          <span class="subtitle">evoluo</span>
+        </div>
+      </div>
+
+      <!-- DUPLICA TUDO PRA LOOP -->
+      <div class="item">
+        <img src="assets/images/pensamentoicone.png" alt="">
+        <div class="text">
+          <span class="title">COGITO</span>
+          <span class="subtitle">penso</span>
+        </div>
+      </div>
+
+      <div class="item">
+        <img src="assets/images/canetaicone.png" alt="">
+        <div class="text">
+          <span class="title">CREO</span>
+          <span class="subtitle">crio</span>
+        </div>
+      </div>
+
+      <div class="item">
+        <img src="assets/images/fogueteicon.png" alt="">
+        <div class="text">
+          <span class="title">EVOLVO</span>
+          <span class="subtitle">evoluo</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+    <!-- Contato -->
+    <section id="contato" class="contato">
+        <div class="container">
+            <div class="contato-grid">
+                <!-- Esquerda -->
+                <div class="contato-info">
+                    <div class="section-header-contato">
+                        <h2>TRANSFORME SUA IDEIA EM REALIDADE</h2>
+                        <p>Deixe a complexidade técnica conosco. Enquanto cuidamos do código e da infraestrutura, você se concentra em expandir seu negócio e conquistar novos clientes.</p>
+                    </div>
+                </div>
+
+<!-- Direita: Formulário -->
+<div class="contato-form-wrapper">
+    <div class="contato-opcoes">
+        <h3>Vamos Conversar?</h3>
+        <p>Escolha a melhor forma para você entrar em contato conosco</p>
+
+        <a href="https://wa.me/seu-numero" target="_blank" class="btn btn-whatsapp">
+            <i class="fab fa-whatsapp"></i>
+            <span>
+                <strong>Mande uma mensagem</strong>
+            </span>
+        </a>
+
+        <div class="divisor">
+            <span>ou</span>
+        </div>
+
+        <p class="email-text">Mande um e-mail preenchendo o formulário abaixo</p>
+    </div>
+
+    <form class="contato-form" onsubmit="enviarFormulario(event)">
+        <div class="form-group">
+            <label for="nome">Nome Completo</label>
+            <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
+        </div>
+
+        <div class="form-group">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" placeholder="seu@email.com" required>
+        </div>
+
+        <div class="form-group">
+            <label for="telefone">Telefone</label>
+            <input type="tel" id="telefone" name="telefone" placeholder="(11) 99999-9999">
+        </div>
+
+        <div class="form-group">
+            <label for="mensagem">Mensagem</label>
+            <textarea id="mensagem" name="mensagem" placeholder="Conte-nos sobre seu projeto..." required></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-large">Enviar E-mail</button>
+    </form>
+</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <!-- Coluna 1: Logo e Descrição -->
+            <div class="footer-col">
+                <div class="footer-logo">
+                    <img src="assets/images/logocogitapng.png" alt="Cogita Labs">
+                </div>
+                <p class="footer-desc">Transformamos ideias em soluções digitais inovadoras que impulsionam o crescimento do seu negócio.</p>
+                <div class="footer-social">
+                    <a href="#" class="social-link" title="Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="#" class="social-link" title="LinkedIn">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="#" class="social-link" title="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="#" class="social-link" title="WhatsApp">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Coluna 2: Links Rápidos -->
+            <div class="footer-col">
+                <h4>Links Rápidos</h4>
+                <ul class="footer-links">
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#servicos">Serviços</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </div>
+
+            <!-- Coluna 3: Serviços -->
+            <div class="footer-col">
+                <h4>Serviços</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Landing Page</a></li>
+                    <li><a href="#">Site Institucional</a></li>
+                    <li><a href="#">E-commerce</a></li>
+                    <li><a href="#">Chatbot IA</a></li>
+                </ul>
+            </div>
+
+            <!-- Coluna 4: Contato -->
+            <div class="footer-col">
+                <h4>Contato</h4>
+                <div class="footer-contact">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <a href="mailto:contato@cogitalabs.com">contato@cogitalabs.com</a>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <a href="tel:+5511999999999">(11) 99999-9999</a>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>São Paulo, SP</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Divider -->
+        <div class="footer-divider"></div>
+
+        <!-- Bottom Footer -->
+        <div class="footer-bottom">
+            <p>&copy; 2026 Cogita Labs. Todos os direitos reservados.</p>
+            <div class="footer-bottom-links">
+                <a href="#">Política de Privacidade</a>
+                <a href="#">Termos de Serviço</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
